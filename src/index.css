@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+.nav-item {
+  @apply text-gray-700 hover:text-blue-600 font-medium transition;
+}
